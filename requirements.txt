@@ -1,0 +1,8 @@
+streamlit
+qrcode
+pillow
+opencv-python
+pyzbar
+segno
+numpy
+imageio
